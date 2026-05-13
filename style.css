@@ -1,0 +1,96 @@
+:root {
+    --bg-dark: #0a0a0a;
+    --sidebar-w: 280px;
+    --primary: #deff9a; /* Cor Verde-Limão da Matriz */
+    --card-bg: #141414;
+    --text: #e0e0e0;
+    --border: rgba(222, 255, 154, 0.1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body { background: var(--bg-dark); color: var(--text); overflow: hidden; }
+
+.app-container { display: flex; width: 100vw; height: 100vh; }
+
+.sidebar {
+    width: var(--sidebar-w);
+    min-width: var(--sidebar-w);
+    background: #0f0f0f;
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header { padding: 40px 20px; text-align: center; }
+.sidebar-header img { width: 50px; filter: drop-shadow(0 0 5px var(--primary)); }
+.sidebar-header h3 { font-size: 11px; color: var(--primary); letter-spacing: 3px; text-transform: uppercase; margin-top: 15px; }
+
+.sidebar-menu { flex: 1; padding: 10px 20px; }
+.menu-item {
+    display: flex;
+    align-items: center;
+    padding: 14px 18px;
+    color: #666;
+    text-decoration: none;
+    border-radius: 12px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu-item i { margin-right: 15px; width: 20px; }
+.menu-item:hover, .menu-item.active { background: rgba(222, 255, 154, 0.08); color: var(--primary); }
+
+.sidebar-footer { padding: 25px; border-top: 1px solid #1a1a1a; text-align: center; color: var(--primary); font-weight: bold; font-size: 18px; }
+
+.main-content {
+    flex: 1;
+    height: 100%;
+    overflow-y: auto;
+    padding: 60px 8%;
+    background: radial-gradient(circle at top right, #1a1a1a, #0a0a0a);
+}
+
+.content-header h1 { font-size: 44px; color: #fff; font-weight: 800; }
+.content-header p { color: #555; font-size: 18px; }
+
+.slide { display: none; animation: slideUp 0.4s ease-out; }
+.slide.active { display: block; }
+
+@keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+h2 { color: var(--primary); font-size: 34px; margin-bottom: 30px; border-left: 5px solid var(--primary); padding-left: 20px; }
+
+.card {
+    background: var(--card-bg);
+    padding: 45px;
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,0.03);
+    line-height: 1.8;
+}
+
+.slide-img { width: 100%; height: 280px; object-fit: cover; border-radius: 20px; margin-bottom: 30px; }
+
+.context-grid { display: grid; grid-template-columns: 1fr 200px; gap: 40px; }
+.context-list li { background: #0c0c0c; padding: 12px; border-radius: 8px; margin-bottom: 8px; border-left: 3px solid var(--primary); list-style: none; color: #bbb; }
+
+.stat-box { display: flex; flex-direction: column; gap: 15px; }
+.stat-item { background: #000; padding: 20px; border-radius: 15px; text-align: center; border: 1px solid var(--border); }
+.stat-value { display: block; font-size: 26px; color: var(--primary); font-weight: 800; }
+.stat-label { font-size: 10px; color: #555; text-transform: uppercase; }
+
+.two-col { display: flex; gap: 40px; align-items: flex-start; }
+.two-col img { width: 350px; border-radius: 20px; }
+.two-col .text { flex: 1; }
+
+.tech-table { width: 100%; border-collapse: collapse; margin-top: 20px; overflow: hidden; border-radius: 10px; }
+.tech-table th { text-align: left; padding: 18px; background-color: var(--primary); color: #000; font-size: 13px; text-transform: uppercase; font-weight: 800; }
+.tech-table td { padding: 18px; border-bottom: 1px solid #1a1a1a; font-size: 16px; background: rgba(0,0,0,0.2); }
+
+.tier-box { padding: 20px; border-radius: 12px; margin-bottom: 12px; border-left: 5px solid var(--primary); background: #0d0d0d; }
+.highlight-box { background: rgba(222, 255, 154, 0.05); border: 1px dashed var(--primary); padding: 30px; border-radius: 20px; }
+
+.nav-controls { margin-top: 50px; display: flex; gap: 20px; justify-content: flex-end; padding-bottom: 60px; }
+.nav-controls button { background: #111; border: 1px solid var(--primary); color: var(--primary); padding: 14px 30px; border-radius: 50px; cursor: pointer; font-weight: 700; transition: 0.3s; }
+.nav-controls button:hover { background: var(--primary); color: #000; }

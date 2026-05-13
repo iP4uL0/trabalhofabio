@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamWave Media - Case 9 HDD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" alt="logo">
+                <h3>Consultoria Tech</h3>
+            </div>
+            
+            <nav class="sidebar-menu">
+                <a href="#intro" class="menu-item active"><i class="fas fa-play"></i> Contexto Estratégico</a>
+                <a href="#problema" class="menu-item"><i class="fas fa-exclamation-triangle"></i> Análise da Crise</a>
+                <a href="#teoria" class="menu-item"><i class="fas fa-book"></i> Definição Técnica</a>
+                <a href="#mecanica" class="menu-item"><i class="fas fa-cogs"></i> Engenharia Física</a>
+                <a href="#comparativo" class="menu-item"><i class="fas fa-table"></i> Matriz de Decisão</a>
+                <a href="#solucao" class="menu-item"><i class="fas fa-tools"></i> Arquitetura Tiered</a>
+                <a href="#seguranca" class="menu-item"><i class="fas fa-shield-alt"></i> Redundância RAID</a>
+                <a href="#defesa" class="menu-item"><i class="fas fa-check-circle"></i> Defesa do HDD</a>
+                <a href="#conclusao" class="menu-item"><i class="fas fa-flag-checkered"></i> Considerações</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <span id="clock">00:00</span>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <h1>StreamWave Media: Case 9</h1>
+                <p>Hardware e Manutenção | Sistemas de Informação - UNIFAFIBE</p>
+            </header>
+
+            <div class="slides-container">
+                
+                <section id="intro" class="slide active">
+                    <h2>Contexto: A Fronteira dos Petabytes</h2>
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Datacenter" class="slide-img">
+                        
+                        <div class="context-grid">
+                            <div class="context-text">
+                                <p>A <strong>StreamWave Media</strong> é uma das maiores plataformas de streaming da América Latina. Diariamente, milhões de usuários acedem a conteúdos em Full HD, 4K e 8K[cite: 12, 16].</p>
+                                
+                                <p>O nosso ecossistema de dados cresce 40% ao ano e inclui[cite: 13, 22]:</p>
+                                <ul class="context-list">
+                                    <li><strong>Masters de Produção:</strong> Filmes e séries originais em 8K[cite: 15, 17].</li>
+                                    <li><strong>Biblioteca Global:</strong> Versões em múltiplos idiomas e legendas[cite: 18].</li>
+                                    <li><strong>Arquivos de Apoio:</strong> Trailers e arquivos temporários de processamento[cite: 19, 20].</li>
+                                    <li><strong>Dados Históricos:</strong> Logs de transmissão e backups de longo prazo[cite: 21].</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="stat-box">
+                                <div class="stat-item">
+                                    <span class="stat-value">+40%</span>
+                                    <span class="stat-label">Crescimento Anual</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">24/7</span>
+                                    <span class="stat-label">Uptime Exigido</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">8K</span>
+                                    <span class="stat-label">Novo Padrão</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="problema" class="slide">
+                    <h2>Análise da Crise de Armazenamento</h2>
+                    <div class="card">
+                        <div class="two-col">
+                            <div class="text">
+                                <p>O datacenter principal atingiu um ponto de saturação crítico[cite: 24]:</p>
+                                <ul>
+                                    <li><strong>Esgotamento de Espaço:</strong> Capacidade disponível diminuindo rapidamente[cite: 26].</li>
+                                    <li><strong>Inviabilidade Econômica:</strong> Custos de expansão insustentáveis com tecnologias Flash[cite: 27, 42].</li>
+                                    <li><strong>Consumo Energético:</strong> Aumento do TDP e demanda de refrigeração por novo servidor[cite: 28, 104].</li>
+                                    <li><strong>Eficiência:</strong> Grande parte do conteúdo é acedida ocasionalmente ("Dados Frios")[cite: 30, 43].</li>
+                                </ul>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=400&q=80" alt="Data Crisis">
+                        </div>
+                    </div>
+                </section>
+
+                <section id="teoria" class="slide">
+                    <h2>Definição Técnica: O HDD Enterprise</h2>
+                    <div class="card">
+                        <p>O <strong>Hard Disk Drive (HDD)</strong> é um sistema de armazenamento magnético não volátil[cite: 57]. Sua função primária é o armazenamento massivo de dados com alta persistência e baixo custo por TB[cite: 58, 77].</p>
+                        <p>Em ambientes de datacenter, utilizamos a interface <strong>SAS (Serial Attached SCSI)</strong> [cite: 72], que permite maior confiabilidade e suporte a operações 24/7 em comparação ao padrão SATA doméstico[cite: 82, 134].</p>
+                    </div>
+                </section>
+
+                <section id="mecanica" class="slide">
+                    <h2>Engenharia Física e Funcionamento</h2>
+                    <div class="card">
+                        <div class="two-col">
+                            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=400&q=80" alt="HDD Physics">
+                            <div class="text">
+                                <p>A mecânica interna do HDD envolve componentes de alta precisão:</p>
+                                <ul>
+                                    <li><strong>Discos Magnéticos:</strong> Pratos que giram a altas rotações (RPM)[cite: 62, 65].</li>
+                                    <li><strong>Braço Mecânico e Cabeças:</strong> Realizam a leitura e gravação eletromagnética sem tocar a superfície[cite: 63, 64, 66].</li>
+                                    <li><strong>Hélio Selado:</strong> Reduz o atrito e a turbulência, permitindo maior densidade de pratos e menor consumo de energia[cite: 73, 104].</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="comparativo" class="slide">
+                    <h2>Matriz de Decisão de Hardware</h2>
+                    <div class="card">
+                        <table class="tech-table">
+                            <thead>
+                                <tr>
+                                    <th>Tecnologia</th>
+                                    <th>Velocidade</th>
+                                    <th>Capacidade</th>
+                                    <th>Custo por TB</th>
+                                    <th>Uso Ideal</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>NVMe</strong></td>
+                                    <td>Extrema</td>
+                                    <td>Baixa/Média</td>
+                                    <td>Muito Alto</td>
+                                    <td>Banco de Dados</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>SSD SATA</strong></td>
+                                    <td>Alta</td>
+                                    <td>Média</td>
+                                    <td>Alto</td>
+                                    <td>Sistema/Cache</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>HDD SAS</strong></td>
+                                    <td>Média</td>
+                                    <td>Altíssima</td>
+                                    <td>Baixo</td>
+                                    <td>Streaming Massa</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Fita LTO</strong></td>
+                                    <td>Baixa</td>
+                                    <td>Massiva</td>
+                                    <td>Mínimo</td>
+                                    <td>Backup/Arquivo</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="highlight-box" style="margin-top: 25px;">
+                            <p><i class="fas fa-check-double"></i> <strong>Conclusão Técnica:</strong> Para Petabytes de vídeo, o HDD SAS é a única solução que equilibra custo sustentável e escalabilidade[cite: 50, 133].</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="solucao" class="slide">
+                    <h2>Arquitetura Tiered (Camadas)</h2>
+                    <div class="card">
+                        <p>Nossa proposta organiza os dados por frequência de acesso[cite: 121, 124]:</p>
+                        <div class="tier-box hot"><strong>Hot (NVMe):</strong> Metadados, trailers e capas de filmes (acesso instantâneo)[cite: 40].</div>
+                        <div class="tier-box warm"><strong>Warm (HDD SAS):</strong> 80% do catálogo. Filmes em 4K e 8K para streaming direto[cite: 45].</div>
+                        <div class="tier-box cold"><strong>Cold (LTO):</strong> Backups de produções e arquivos brutos raramente acedidos[cite: 87].</div>
+                    </div>
+                </section>
+
+                <section id="seguranca" class="slide">
+                    <h2>Redundância e Resiliência: RAID 6</h2>
+                    <div class="card">
+                        <p>Para mitigar o risco de falhas em milhares de discos[cite: 53, 101, 102]:</p>
+                        <ul>
+                            <li><strong>RAID 6 (Dupla Paridade):</strong> Permite a perda simultânea de até <strong>dois HDDs</strong> por array sem perda de dados[cite: 123].</li>
+                            <li><strong>Substituição a Quente (Hot Spare):</strong> Discos reserva prontos para assumir a carga imediatamente.</li>
+                            <li><strong>Monitorização SMART:</strong> Predição de falhas antes que ocorram problemas físicos.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="defesa" class="slide">
+                    <h2>Defesa Técnica: O Papel do HDD</h2>
+                    <div class="card">
+                        <div class="highlight-box">
+                            <p><strong>Por que HDD?</strong> O streaming é uma operação de <strong>Leitura Sequencial</strong>. Uma vez localizado o ficheiro, a taxa de transferência de um HDD Enterprise é mais do que suficiente para múltiplos streams 4K em paralelo[cite: 127, 128].</p>
+                            <p><strong>Custo-Benefício:</strong> Pelo preço de 100TB de SSD, a StreamWave adquire 1.000TB (1PB) de HDD SAS de Hélio[cite: 125].</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="conclusao" class="slide">
+                    <h2>Considerações Finais</h2>
+                    <div class="card">
+                        <p>O HDD continua a ser a solução mais eficiente economicamente para o armazenamento massivo de plataformas de streaming[cite: 141]. Ele garante que a expansão de Petabytes seja sustentável, segura e escalável para o futuro da StreamWave Media[cite: 135, 138].</p>
+                    </div>
+                </section>
+            </div>
+
+            <div class="nav-controls">
+                <button id="prevBtn"><i class="fas fa-chevron-left"></i> Anterior</button>
+                <button id="nextBtn">Próximo <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const menuItems = document.querySelectorAll('.menu-item');
+        const slides = document.querySelectorAll('.slide');
+        let currentIndex = 0;
+
+        function updateSlide(index) {
+            slides.forEach(s => s.classList.remove('active'));
+            menuItems.forEach(m => m.classList.remove('active'));
+            slides[index].classList.add('active');
+            menuItems[index].classList.add('active');
+            currentIndex = index;
+            document.querySelector('.main-content').scrollTop = 0;
+        }
+
+        menuItems.forEach((item, index) => {
+            item.addEventListener('click', (e) => {
+                e.preventDefault();
+                updateSlide(index);
+            });
+        });
+
+        document.getElementById('nextBtn').addEventListener('click', () => {
+            if (currentIndex < slides.length - 1) updateSlide(currentIndex + 1);
+        });
+
+        document.getElementById('prevBtn').addEventListener('click', () => {
+            if (currentIndex > 0) updateSlide(currentIndex - 1);
+        });
+
+        setInterval(() => {
+            document.getElementById('clock').innerText = new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+        }, 1000);
+    </script>
+</body>
+</html>
